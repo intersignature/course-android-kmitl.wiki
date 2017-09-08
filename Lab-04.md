@@ -4,7 +4,7 @@
 ## INTENT AND FILTER
 
 **Intent** --> เป็นคำสั่งเปิดจากหน้านึงไปอีกหน้า หรือจากแอพนึงไปอีกแอพ โดยแยกเป็น 
-* EXPLICIT INTENT คือ อยู่ในappเดียวกัน
+* **EXPLICIT INTENT** คือ อยู่ในappเดียวกัน
 
 ```
 Intent intent = new Intent(MainActivity.this, SecondActivity.class);
@@ -15,7 +15,7 @@ startActivity(intent);
 finish();
 ```
 
-* IMPLICIT INTENT คือ จะส่งไปที่ android system ก่อนหลังจากนั้นจะเช็คเงื่อนไข เช่นถ้าตรงกับ youtube จะลิงค์ไปที่ youtube แต่ถ้ามีตรงมากกว่า 1 แอป ระบบจะให้เลือกว่าจะไปแอพไหน
+* **IMPLICIT INTENT** คือ จะส่งไปที่ android system ก่อนหลังจากนั้นจะเช็คเงื่อนไข เช่นถ้าตรงกับ youtube จะลิงค์ไปที่ youtube แต่ถ้ามีตรงมากกว่า 1 แอป ระบบจะให้เลือกว่าจะไปแอพไหน
 
 **Extra** คือค่าที่จะส่งข้ามแอพโดยจะเก็บเป็น key and value Ex. key = x, value = 30 และแอพที่รับก็จะรับตาม key
 
