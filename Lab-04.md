@@ -66,6 +66,6 @@ tvDot.setText("CenterX : " + dotParcelable.getCenterX() +
 ```
 โค๊ดในไฟล์ DotParcelable ต้องมี เพิ่ม Parcelable, constructor, แสดงString 
 
-เทียบระหว่าง **SERIALIZABLE** และ **PARCELABLE** 
+## เทียบระหว่าง SERIALIZABLE และ PARCELABLE
 
 **PARCELABLE** เหมาะกับ android กว่า **SERIALIZABLE** และ **PARCELABLE** ไม่เปลือง memory และทั้งคู่เป็นการส่งทางเดียวส่งแล้วจบ แต่ถ้าอยากจะส่งกลับจะต้องเขียนเอง
