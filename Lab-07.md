@@ -20,7 +20,7 @@ Ex. ของ Xml
 <age>30</age>
 <person>
 ```
-### การบ้าน
+# การบ้าน
 
 โหลดรูปจากjsonเลย 
 มีปุ่มเปลี่ยน grid view & list view
