@@ -20,3 +20,12 @@ Ex. ของ Xml
 <age>30</age>
 <person>
 ```
+### การบ้าน
+
+โหลดรูปจากjsonเลย 
+มีปุ่มเปลี่ยน grid view & list view
+list view แสดงจำนวนlike comment บนรูป
+grid view แสดงบนรูปโดยใช้ไอคอน
+
+## เพิ่มเติม
+เปลี่ยนuserได้
